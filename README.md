@@ -1,4 +1,4 @@
-# 厨艺视觉助手 · Cooking Vision Assistant
+[# 厨艺视觉助手 · Cooking Vision Assistant
 
 > 摄像头对着锅，AI 告诉你「现在什么状态、下一步做什么、火开多大」。
 > A real-time cooking coach that watches your wok and talks you through it.
@@ -126,3 +126,4 @@ docs/                  架构图与界面截图
 ## License
 
 MIT
+](https://github.com/huang123061/cooking-vision-assistant/blob/main/README.md)
