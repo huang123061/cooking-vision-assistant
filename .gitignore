@@ -1,0 +1,17 @@
+# 凭据与本地数据
+.env
+.env.local
+
+# 运行产物
+logs/
+reports/
+tts_cache/
+摄像头预览/
+__pycache__/
+*.pyc
+
+# 依赖与编辑器
+.venv/
+venv/
+.idea/
+.vscode/

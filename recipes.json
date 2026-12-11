@@ -1,0 +1,596 @@
+{
+  "番茄炒蛋": [
+    {
+      "title": "第1步：备菜（番茄切块，鸡蛋打散加盐）",
+      "criteria": "碗中可见打散的均匀蛋液，案板或盘中可见切好的番茄块",
+      "expected_sec": 60,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：热锅倒油",
+      "criteria": "锅底铺有适量食用油，油面微亮出现细纹或轻微热气",
+      "expected_sec": 25,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：下蛋液",
+      "criteria": "蛋液已倒入热油锅中，底部边缘开始起泡定型",
+      "expected_sec": 15,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：翻炒鸡蛋",
+      "criteria": "蛋液基本凝固并被炒散成金黄蓬松块状，无明显生蛋液",
+      "expected_sec": 35,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：盛出鸡蛋",
+      "criteria": "炒好的鸡蛋已从锅中盛出，锅底基本清空",
+      "expected_sec": 15,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：炒番茄",
+      "criteria": "番茄块下锅翻炒至边缘软塌并炒出明显红色番茄汁",
+      "expected_sec": 60,
+      "is_timer_step": false
+    },
+    {
+      "title": "第7步：混合",
+      "criteria": "之前炒好的鸡蛋已倒回锅中，与番茄汁充分翻拌均匀",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第8步：调味出锅",
+      "criteria": "完成加盐/糖等调味并翻匀收汁，准备盛盘或已盛盘",
+      "expected_sec": 25,
+      "is_timer_step": false
+    }
+  ],
+  "青椒肉丝": [
+    {
+      "title": "第1步：备菜（肉丝腌制，青椒切丝）",
+      "criteria": "可见腌制好的肉丝与切好的青椒丝",
+      "expected_sec": 60,
+      "is_timer_step": true
+    },
+    {
+      "title": "第2步：热锅倒油",
+      "criteria": "锅底倒油并加热至出现油纹",
+      "expected_sec": 25,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：滑炒肉丝",
+      "criteria": "肉丝下锅滑散并全部变色发白/微焦熟透",
+      "expected_sec": 45,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：盛出肉丝",
+      "criteria": "熟肉丝已盛出，锅内留底油或基本清空",
+      "expected_sec": 15,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：炒青椒",
+      "criteria": "青椒丝下锅炒至表皮微起虎皮纹、略微变软断生",
+      "expected_sec": 45,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：合炒",
+      "criteria": "肉丝倒回锅中与青椒丝充分翻炒融合",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第7步：调味出锅",
+      "criteria": "淋入生抽/盐翻匀入味，色泽油亮可出锅",
+      "expected_sec": 25,
+      "is_timer_step": false
+    }
+  ],
+  "蛋炒饭": [
+    {
+      "title": "第1步：备菜（打蛋、米饭打散）",
+      "criteria": "蛋液打散且冷米饭已拨散无明显大结块",
+      "expected_sec": 45,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：热锅倒油",
+      "criteria": "锅内倒油烧热，油面发亮",
+      "expected_sec": 25,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：炒蛋",
+      "criteria": "蛋液倒入锅中炒至半凝固或金黄小碎块",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：下饭翻炒",
+      "criteria": "米饭下锅充分压散翻炒，米粒粒粒分明裹上蛋液呈金黄色",
+      "expected_sec": 75,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：调味",
+      "criteria": "加入盐/酱油等调料并翻炒均匀",
+      "expected_sec": 25,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：撒葱出锅",
+      "criteria": "撒入葱花翻拌出香味即可出锅",
+      "expected_sec": 20,
+      "is_timer_step": false
+    }
+  ],
+  "可乐鸡翅": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "鸡翅两面各划两刀，冷水下锅加姜片料酒焯水，水开后煮2分钟捞出，擦干水分。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：煎鸡翅",
+      "criteria": "锅中少油，中小火把鸡翅两面煎至金黄，约3-4分钟。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：调味",
+      "criteria": "下姜片，加生抽、老抽，翻匀上色。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：倒可乐",
+      "criteria": "倒入可乐，没过鸡翅一半即可，大火烧开。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：焖煮",
+      "criteria": "转小火，盖盖焖10-12分钟（可用计时器）。",
+      "expected_sec": 30,
+      "is_timer_step": true
+    },
+    {
+      "title": "第6步：收汁",
+      "criteria": "开盖转中大火，不停翻动，收到汤汁浓稠裹住鸡翅，约2-3分钟。",
+      "expected_sec": 30,
+      "is_timer_step": true
+    }
+  ],
+  "宫保鸡丁": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "鸡胸肉切1.5厘米丁，加料酒、生抽、淀粉抓匀腌10分钟；调碗汁（生抽2勺+醋1勺+糖1勺+淀粉半勺+水2勺）。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：炒花生",
+      "criteria": "冷锅冷油下花生米，小火炒到微黄酥脆，盛出备用。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：滑炒鸡丁",
+      "criteria": "中火，油热后下鸡丁快速滑散，变色即盛出（约1分钟）。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：炒香料",
+      "criteria": "小火，下干辣椒、花椒、姜蒜末，炒出香味（别炒黑）。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：回锅",
+      "criteria": "倒入鸡丁，淋碗汁，大火快速翻炒至汁浓。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：下花生",
+      "criteria": "关火前倒入花生米，翻两下出锅（早了会软）。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ],
+  "干煸豆角": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "豆角摘去两头和筋，掰成5厘米段，洗净后**彻底擦干**；蒜切末。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：热锅倒油",
+      "criteria": "中火，油比平时稍多。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：煸豆角",
+      "criteria": "下豆角，中小火慢慢煸，不停翻动，约5-7分钟，直到表面起皱、颜色变深绿。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：下配料",
+      "criteria": "把豆角推到一边，下蒜末、干辣椒、花椒，炒出香味。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：调味",
+      "criteria": "加盐、生抽，与豆角翻匀。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：出锅",
+      "criteria": "豆角表皮微皱、颜色深绿发亮即可。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ],
+  "手撕包菜": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "包菜用手撕成大片（不用刀切，撕的边更容易入味），洗净沥干；蒜切片、干辣椒剪段。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：热锅倒油",
+      "criteria": "中火，油热后下蒜片和干辣椒。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：爆香",
+      "criteria": "约10秒，闻到辣香即可，别把辣椒炒黑。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：下包菜",
+      "criteria": "转大火，快速翻炒，让叶片受热卷曲。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：调味",
+      "criteria": "沿锅边淋生抽、香醋，加盐，翻匀。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：出锅",
+      "criteria": "叶片变软塌、边缘微透明即可出锅，全程约1.5-2分钟。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ],
+  "清蒸鲈鱼": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "鲈鱼去鳞去内脏洗净，两面各划两刀；用料酒和姜片抹一遍，腌10分钟去腥。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：摆盘",
+      "criteria": "盘底垫姜片和葱段，鱼放上去，鱼身再放几片姜。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：水开上锅",
+      "criteria": "锅里水**烧开后**再放鱼，大火蒸8分钟（500克左右，每多100克加1分钟）。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：倒掉汤汁",
+      "criteria": "蒸好后把盘里的腥水倒掉，姜葱挑走。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：淋汁",
+      "criteria": "鱼身铺葱丝，淋蒸鱼豉油。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：淋热油",
+      "criteria": "另起锅烧热2勺油，**浇在葱丝上**激出香味。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ],
+  "番茄鸡蛋汤": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "番茄切小块，鸡蛋打散备用。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：炒番茄",
+      "criteria": "锅中少油，中火把番茄炒出红汁，约1-2分钟。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：加水",
+      "criteria": "倒入2碗热水，大火烧开。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：调味",
+      "criteria": "加盐，搅匀。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：淋蛋液",
+      "criteria": "转小火，让汤保持微沸，沿锅边转圈淋入蛋液，静置5秒再轻轻推散。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：出锅",
+      "criteria": "撒葱花、滴几滴香油。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ],
+  "红烧茄子": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "茄子切滚刀块，撒少许盐腌10分钟，挤掉水分，表面拍一层薄淀粉（减少吸油）。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：煎茄子",
+      "criteria": "中火，油稍多，把茄子煎到表面金黄、变软，盛出。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：炒香料",
+      "criteria": "锅中留底油，下蒜末炒香。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：回锅调味",
+      "criteria": "倒回茄子，加生抽、老抽、糖、醋和半碗水，翻匀。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：烧制",
+      "criteria": "小火焖2-3分钟，让茄子吸饱汤汁。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：收汁出锅",
+      "criteria": "大火收汁至浓稠，撒葱花。",
+      "expected_sec": 30,
+      "is_timer_step": true
+    }
+  ],
+  "葱油拌面": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "小葱洗净擦干，葱白和葱绿分开切段。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：熬葱油",
+      "criteria": "冷油下葱白，小火慢炸，炸到葱白微黄，再下葱绿，炸到焦黄酥脆后捞出（葱油留着）。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：调酱汁",
+      "criteria": "葱油里加生抽、老抽、糖，小火煮到糖化开、微微冒泡，关火。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：煮面",
+      "criteria": "另起锅烧水，水开后下面条，煮到断生（按包装时间）。",
+      "expected_sec": 30,
+      "is_timer_step": true
+    },
+    {
+      "title": "第5步：拌面",
+      "criteria": "面条捞出沥干（不要过水），趁热倒入葱油酱汁，拌匀。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：装盘",
+      "criteria": "撒上炸好的葱段。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ],
+  "蒜蓉炒青菜": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "青菜洗净沥干水分，切成适口大小；蒜切末。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：热锅倒油",
+      "criteria": "中火，油热后下蒜末。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：爆香蒜末",
+      "criteria": "蒜末边缘微微发黄、出香味即可，约10-15秒。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：下青菜",
+      "criteria": "转中大火，快速翻炒，让菜叶均匀受热。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：调味",
+      "criteria": "加盐，快速翻匀。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：出锅",
+      "criteria": "菜叶变深绿变软、菜梗断生时立刻出锅。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ],
+  "青椒土豆丝": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "土豆去皮切细丝，放清水里泡5分钟去淀粉；青椒切丝；蒜切末。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：热锅倒油",
+      "criteria": "中火。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：爆香",
+      "criteria": "下蒜末，10秒出香味。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：下土豆丝",
+      "criteria": "中大火快速翻炒1-2分钟，让每根丝都受热。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：下青椒丝",
+      "criteria": "继续翻炒约30秒。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：调味出锅",
+      "criteria": "沿锅边淋白醋、加盐，快速翻匀出锅。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ],
+  "韭菜炒鸡蛋": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "韭菜洗净沥干，切成3-4厘米段（根部和叶子分开放）；鸡蛋打散加少许盐。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：炒蛋",
+      "criteria": "中火，油热后倒入蛋液，等边缘凝固后炒成大块，盛出。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：炒韭菜根",
+      "criteria": "锅中留底油，先下韭菜根部，大火炒10秒。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：下韭菜叶",
+      "criteria": "再下叶子，快速翻炒。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：回锅鸡蛋",
+      "criteria": "倒入炒好的鸡蛋，加盐，快速翻匀。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：出锅",
+      "criteria": "韭菜变软、颜色翠绿即出锅（全程不超过1分钟）。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ],
+  "麻婆豆腐": [
+    {
+      "title": "第1步：备菜",
+      "criteria": "豆腐切2厘米见方块，放淡盐水里泡5分钟；淀粉加水调成水淀粉。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第2步：炒肉末",
+      "criteria": "中火少油，下肉末炒散至变色。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第3步：炒豆瓣酱",
+      "criteria": "转小火，下豆瓣酱和姜蒜末，炒出红油，约20-30秒。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第4步：加水烧开",
+      "criteria": "倒入半碗清水或高汤，大火烧开。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第5步：下豆腐",
+      "criteria": "轻轻推入豆腐块，转小火煮2-3分钟入味。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第6步：勾芡",
+      "criteria": "分两次淋入水淀粉，边淋边轻推，汤汁变浓稠即可。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    },
+    {
+      "title": "第7步：出锅",
+      "criteria": "撒花椒粉和葱花。",
+      "expected_sec": 30,
+      "is_timer_step": false
+    }
+  ]
+}
